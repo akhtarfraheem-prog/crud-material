@@ -14,11 +14,9 @@ export const getUsers = (search = '', sortBy = 'id', sortOrder = 'ASC') => {
     params: { search, sortBy, sortOrder }
   });
 };
-
 export const getUserById = (id) => {
   return api.get(`/users/${id}`);
 };
-
 export const createUser = (userData) => {
   return api.post('/users', userData);
 };
